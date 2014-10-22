@@ -4,7 +4,7 @@
 
 ##Documentation
 
-* UGUI specific data attributes (argOrder, argPrefix, argSuffix)
+* [UGUI specific data attributes](https://github.com/TheJaredWilcurt/UGUI/wiki/UGUI-Attributes) (argOrder, argPrefix, argSuffix)
 
 * * *
 
