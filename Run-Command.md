@@ -28,7 +28,7 @@ If you wanted to retrieve some text from a command line and put it on the page, 
       $("#itsTricky").html("<pre>Node Version: " + data + "</pre>");
     });
 
-The code that is sent to the command line is `node --version`. To which it responds with 'v0.10.30`. So the DOM gets updated to look like this now:
+The code that is sent to the command line is `node --version`. To which it responds with `v0.10.30`. So the DOM gets updated to look like this now:
 
     <div id="itsTricky">
         <pre>Node Version: v0.10.30</pre>
