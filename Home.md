@@ -5,6 +5,7 @@
 ##Documentation
 
 * [UGUI specific data attributes](https://github.com/TheJaredWilcurt/UGUI/wiki/UGUI-Attributes) (argOrder, argPrefix, argSuffix)
+* [The "Run Command" Function](https://github.com/TheJaredWilcurt/UGUI/wiki/Run-Command) (runcmd)
 
 * * *
 
