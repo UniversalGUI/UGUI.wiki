@@ -1,6 +1,6 @@
 #Run Command
 
-The run command function or `runcmd()` for short, is an easy way to send commands to the user's command line/terminal and to get text back from it. Please do not confuse it with the 80's hip-hop groun Run DMC.
+The run command function or `runcmd()` for short, is an easy way to send commands to the user's command line/terminal and to get text back from it. Please do not confuse it with the 80's hip-hop group Run DMC.
 
 * * *
 
