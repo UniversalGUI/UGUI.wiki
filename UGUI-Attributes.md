@@ -32,6 +32,8 @@ If there are only 4 options on the page, setting the argOrder to 4 would still m
 
 If you want to use a form element that interacts with the GUI and isn't related to the arguments being sent out to the command line, do not give it a `data-argOrder`. You could for example create a dropdown box that pre-fills out a form based on a template you created. This may alter the values of the form elements that have data-argOrders, but this dropdown itself doesn't exist to give argument options to the end user.
 
+**TLDR:** This is a data-attribute that takes care of the order in which arguments are sent to the command line/terminal.
+
 ##data-argPrefix & data-argSuffix
 
 ###Suffix
@@ -75,3 +77,5 @@ The executable will think the file supplied is `c:\documents` and then there are
 
     <input data-argOrder="99" type="file" data-argPrefix='"' data-argSuffix='"' />
     executable "c:\documents and settings\jdoe\desktop\file.txt"
+
+**TLDR:** These allow you to add text before and after the value of form element before it gets sent to the command line/terminal.
