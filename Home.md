@@ -2,6 +2,9 @@
 
 * * *
 
+* [Apps made with UGUI](https://github.com/UniversalGUI/UGUI/wiki/Apps-made-with-UGUI)
+
+* * *
 ##Documentation
 
 * [UGUI specific data attributes](https://github.com/TheJaredWilcurt/UGUI/wiki/UGUI-Attributes) (argOrder, argPrefix, argSuffix)
