@@ -10,7 +10,7 @@ View, Encode, and Decode FLIF files (Free Lossless Image Format). These files ar
 
 * * *
 
-### [UGUI: Git Branch Deleter](https://github.com/TheJaredWilcurt/UGUI-Git-Branch-Deleter)
+### [UGUI: Git Branch Deleter](http://thejaredwilcurt.github.io/UGUI-Git-Branch-Deleter/)
 
 <p align="center"><img src="https://raw.githubusercontent.com/TheJaredWilcurt/UGUI-Git-Branch-Deleter/master/_img/screenshot.png" alt="Screenshot" /></p>
 
