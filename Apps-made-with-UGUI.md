@@ -2,7 +2,7 @@ A listing of apps that have used the UGUI library or framework:
 
 * * *
 
-### [UGUI: FLIF](https://github.com/FLIF-hub/UGUI_FLIF/releases)
+### [UGUI: FLIF](http://flif.info/UGUI_FLIF)
 
 <p align="center"><img src="http://i.imgur.com/mt80RRZ.gif" alt="Screenshot" /></p>
 
