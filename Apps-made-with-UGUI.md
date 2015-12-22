@@ -1,5 +1,10 @@
 A listing of apps that have used the UGUI library or framework:
 
+### Navigate this page:
+1. [UGUI: FLIF](#ugui-flif)
+1. [UGUI: Git Branch Deleter](#ugui-git-branch-deleter)
+1. [UGUI: Wifi](#ugui-wifi)
+
 * * *
 
 ### [UGUI: FLIF](http://flif.info/UGUI_FLIF)
@@ -19,3 +24,9 @@ View a listing of branches in a repo and allow you to easily delete your local c
 Integrates with Jira and GitHub (including internal/corporate/enterprise versions).
 
 * * *
+
+### [UGUI: Wifi](http://github.com/TheJaredWilcurt/UGUI-Wifi)
+
+<p align="center"><img src="http://i.imgur.com/SPRZbZj.png" alt="Screenshot" /></p>
+
+This app allows you to view networks in your area and connect to them.
