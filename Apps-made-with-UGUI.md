@@ -2,7 +2,7 @@ A listing of apps that have used the UGUI library or framework:
 
 ### Navigate this page:
 1. [UGUI: FLIF](#ugui-flif)
-1. [UGUI: pa11y](#ugui-pa11y)
+1. [Koa11y](#koa11y)
 1. [UGUI: Git Branch Deleter](#ugui-git-branch-deleter)
 1. [UGUI: Wifi](#ugui-wifi)
 
@@ -16,11 +16,11 @@ View, Encode, and Decode FLIF files (Free Lossless Image Format). These files ar
 
 * * *
 
-### [UGUI: pa11y](http://thejaredwilcurt.github.io/UGUI-pa11y)
+### [Koa11y](http://open-indy.github.io/Koa11y)
 
-<p align="center"><a href="http://thejaredwilcurt.github.io/UGUI-pa11y"><img src="http://thejaredwilcurt.github.io/UGUI-pa11y/_img/screenshot.png" alt="Screenshot"></a></p>
+<p align="center"><a href="http://open-indy.github.io/Koa11y"><img src="http://open-indy.github.io/Koa11y/_img/screenshot-win.png" alt="Screenshot"></a></p>
 
-**UGUI: pa11y** is a simple tool to detect accessibility problems on your website using WCAG and Section 508 guidelines. It can export a report in multiple formats (JSON, XML, CSV, Markdown, and HTML).
+**Koa11y** is a simple tool to detect accessibility problems on your website using WCAG and Section 508 guidelines. It can export a report in multiple formats (HTML, JSON, XML, CSV, Markdown).
 
 * * *
 
